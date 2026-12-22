@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Common Brick Advisory</title>
+<meta name="description" content="Operations, project management and event strategy for small and mid-sized businesses. Clear plans, plain language, and systems that keep up with you.">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,100;1,9..144,400..600,100&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, polished, quietly confident. Like a beautifully printed stationery set.
+   IDEA: the logo itself. Soft round serif, fine spaced capitals, one hairline rule, ball-terminal dots.
+   PICTURE: an arched window in blush holding the cba mark, a fine brick outline arch behind it, three small dots.
+   COLOUR and TYPE: cream ground, chocolate text, brick only for the logo, accents and buttons. Fraunces (soft) + Montserrat light.
+   LAYOUT: airy, centered moments, thin rules instead of boxes, arches instead of corners. Always light. */
+:root{color-scheme:light;--bg:#E8E4DA;--paper:#F3EEE6;--blush:#E6D3CA;--ink:#4A3228;--muted:#76574C;--brick:#9B3333;--deep:#7A2828;--line:#C9B8AC}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 16.5px/1.75 Montserrat,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-variation-settings:"SOFT" 100;font-weight:500;line-height:1.12;text-wrap:balance;margin:0;color:var(--ink)}
+h2{font-size:clamp(32px,4vw,46px)}
+h2 em,h1 em{font-style:italic;color:var(--brick)}
+h3{font-size:22px;font-weight:500}
+b,strong{font-weight:500}
+a{color:var(--brick)}
+.band{padding:clamp(56px,8vw,112px) max(6vw,18px)}
+.wrap{max-width:1120px;margin:0 auto}
+.caps{font:400 12px/1.4 Montserrat,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--brick)}
+.hair{width:72px;height:1px;background:var(--brick);border:0;margin:22px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 30px;border-radius:999px;font:500 14px Montserrat,Arial,sans-serif;letter-spacing:.06em;text-decoration:none;border:1px solid var(--brick);transition:background .25s,color .25s}
+.btn.solid{background:var(--brick);color:#F7F2EC}.btn.solid:hover{background:var(--deep);border-color:var(--deep)}
+.btn.line{color:var(--brick);background:transparent}.btn.line:hover{background:var(--blush)}
+a:focus-visible{outline:2px solid var(--brick);outline-offset:4px}
+.lede{font-size:18px;color:var(--muted);max-width:58ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{max-width:calc(1120px + 2 * max(6vw,18px));margin:0 auto;padding:26px max(6vw,18px) 0;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+header img{height:64px;width:auto;display:block}
+nav{display:flex;gap:4px 28px;flex-wrap:wrap;align-items:center}
+nav a{font:400 12px Montserrat,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);text-decoration:none;padding:12px 0}
+nav a:hover{color:var(--brick)}
+</style>
+<header>
+  <a href="#top" aria-label="Common Brick Advisory home"><img src="cba-lockup-brick.png" alt="Common Brick Advisory"></a>
+  <nav aria-label="Main"><a href="#help">Services</a><a href="#how">Process</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,6vw,88px);align-items:center}
+.hero h1{font-size:clamp(40px,5.4vw,64px);font-weight:500}
+.hero .lede{margin:0 0 34px}
+.ctas{display:flex;gap:14px;flex-wrap:wrap}
+.note{font-size:14px;color:var(--muted);margin-top:16px}
+.arch{position:relative;width:min(100%,420px);aspect-ratio:4/5;margin-inline:auto}
+.arch svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.a-fill{fill:var(--blush)}.a-line{fill:none;stroke:var(--brick);stroke-width:1.2}.a-dot{fill:var(--brick)}
+.arch img{position:absolute;left:50%;top:60%;width:62%;transform:translate(-50%,-50%)}
+.fade{animation:fade 1s ease-out both}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media(max-width:780px){.hero{grid-template-columns:1fr}.arch{width:min(80%,340px)}}
+</style>
+<section class="band" id="top">
+  <div class="wrap hero">
+    <div class="fade">
+      <p class="caps">Operations &amp; project management</p>
+      <h1>You already know something isn't working. <em>Let's figure out what.</em></h1>
+      <hr class="hair">
+      <p class="lede">I help small and mid-sized businesses build systems that keep up with them, with clear plans and plain language.</p>
+      <div class="ctas"><a class="btn solid" id="book" href="mailto:commonbrickadvisory@gmail.com?subject=Booking%20a%2015-minute%20call">Book a 15-minute call</a><a class="btn line" href="mailto:commonbrickadvisory@gmail.com">Email me</a></div>
+      <p class="note">commonbrickadvisory@gmail.com</p>
+    </div>
+    <div class="arch fade" style="animation-delay:.2s">
+      <svg viewBox="0 0 400 500" aria-hidden="true">
+        <path class="a-line" d="M22 500 V200 A178 178 0 0 1 378 200 V500"/>
+        <path class="a-fill" d="M48 486 V214 A152 152 0 0 1 352 214 V486 Z"/>
+        <circle class="a-dot" cx="200" cy="96" r="5"/>
+        <circle class="a-dot" cx="182" cy="96" r="3"/>
+        <circle class="a-dot" cx="218" cy="96" r="3"/>
+      </svg>
+      <img src="cba-lockup-brick.png" alt="">
+    </div>
+  </div>
+</section>
+
+<style>
+.quote{background:var(--paper);text-align:center}
+.quote p.big{font-family:Fraunces,Georgia,serif;font-variation-settings:"SOFT" 100;font-style:italic;font-size:clamp(24px,3.2vw,36px);line-height:1.35;max-width:30ch;margin:0 auto;color:var(--ink)}
+.quote .hair{margin:28px auto}
+.pains{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:36px;text-align:left;margin-top:8px}
+.pains h3{font-size:20px;margin-bottom:8px}
+.pains p{margin:0;color:var(--muted);font-size:15.5px}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--brick);margin-bottom:14px}
+</style>
+<section class="band quote">
+  <div class="wrap">
+    <p class="caps">Sound familiar?</p>
+    <p class="big" style="margin-top:18px">Most businesses don't need more ideas. They need a plan for the ones they already have.</p>
+    <hr class="hair">
+    <div class="pains">
+      <div><span class="dot"></span><h3>Everything runs through you</h3><p>Every question and every decision lands on your plate, so stepping away means things slip.</p></div>
+      <div><span class="dot"></span><h3>Clients get lost along the way</h3><p>Inquiries wait, follow-ups depend on memory, and past clients quietly drift away.</p></div>
+      <div><span class="dot"></span><h3>Your tools don't talk</h3><p>Booking in one place, notes in another, billing somewhere else, and a lot of copying in between.</p></div>
+      <div><span class="dot"></span><h3>Marketing on repeat</h3><p>You want fresh ways to bring people in that actually feel like your business.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.svc-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 64px;align-items:end}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:22px;margin-top:48px}
+.card{background:var(--paper);padding:44px 28px 30px;border-radius:160px 160px 4px 4px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:10px}
+.card .caps{font-size:11px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.retainer{margin-top:26px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:30px 0;display:flex;gap:20px 40px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.retainer p{margin:6px 0 0;max-width:62ch;color:var(--muted)}
+@media(max-width:780px){.svc-head{grid-template-columns:1fr}}
+</style>
+<section class="band" id="help">
+  <div class="wrap">
+    <div class="svc-head">
+      <div><p class="caps">Services</p><h2 style="margin-top:14px">Structure that works for you, <em>not against you.</em></h2></div>
+      <p class="lede" style="margin:0">I see the operations side and the customer side at the same time, and build what fits both.</p>
+    </div>
+    <div class="svc">
+      <div class="card"><span class="caps">Audit</span><h3>Operations checkup</h3><p>A clear look at how things run today, where the gaps are, and a written plan for what to fix first.</p></div>
+      <div class="card"><span class="caps">Systems</span><h3>Tools that work together</h3><p>Getting the right tools in place and working together, so nothing falls through the cracks and your day runs smoother.</p></div>
+      <div class="card"><span class="caps">Projects</span><h3>A steady hand on big projects</h3><p>Whether it's a launch, a move or a new system rollout, I keep the moving parts organized and on track.</p></div>
+      <div class="card"><span class="caps">Events</span><h3>Events that bring in customers</h3><p>Memorable events and unexpected partnerships that keep people talking and coming back.</p></div>
+    </div>
+    <div class="retainer"><div><h3>Ongoing support</h3><p>Some work is a single project. Most of it keeps going. I stay on monthly so the business keeps moving forward.</p></div><a class="btn line" href="#contact">Ask about it</a></div>
+  </div>
+</section>
+
+<style>
+.how{background:var(--paper)}
+.how .wrap{text-align:center}
+.steps{list-style:none;margin:52px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:36px;text-align:center;counter-reset:s}
+.steps li{counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:52px;height:52px;margin:0 auto 18px;border:1px solid var(--brick);border-radius:50%;font:italic 500 22px Fraunces,Georgia,serif;color:var(--brick)}
+.steps h3{font-size:20px;margin-bottom:8px}
+.steps p{margin:0;color:var(--muted);font-size:15px}
+.promise{margin:56px auto 0;max-width:34ch;font-family:Fraunces,Georgia,serif;font-variation-settings:"SOFT" 100;font-style:italic;font-size:clamp(21px,2.4vw,26px);line-height:1.4}
+</style>
+<section class="band how" id="how">
+  <div class="wrap">
+    <p class="caps">Process</p>
+    <h2 style="margin-top:14px">How we'll work <em>together</em></h2>
+    <ol class="steps">
+      <li><h3>We talk</h3><p>Tell me what's going on and what you want to be different. I'll ask a lot of questions.</p></li>
+      <li><h3>I map it out</h3><p>You'll get a short written plan with what I'll focus on, what you'll get, and the timeline, so we're on the same page from day one.</p></li>
+      <li><h3>We build it</h3><p>I keep you in the loop the whole way, so you always know where things stand.</p></li>
+      <li><h3>We grow from here</h3><p>As your business changes, I'm right there with you, keeping things running and taking on what's next.</p></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,88px);align-items:center}
+.portrait{aspect-ratio:3/4;width:100%;max-width:360px;border-radius:999px 999px 4px 4px;background:var(--blush);display:grid;place-items:center;outline:1px solid var(--brick);outline-offset:12px;margin:14px}
+.portrait img{width:58%}
+.about p{margin:0 0 16px}
+@media(max-width:780px){.about{grid-template-columns:1fr}.portrait{max-width:260px}}
+</style>
+<section class="band" id="about">
+  <div class="wrap about">
+    <div class="portrait"><img src="cba-lockup-brick.png" alt=""></div>
+    <div>
+      <p class="caps">About</p>
+      <h2 style="margin:14px 0 24px">Hi, I'm <em>Ashley.</em></h2>
+      <p>I've spent over 12 years managing projects in fast-paced, deadline-driven environments where accuracy and confidentiality matter. What I'm best at is walking into a business and spotting what's getting in the way.</p>
+      <p>I started Common Brick Advisory to give small and mid-sized businesses the same structure bigger companies have, without the rigidity. The name is a nod to my Chicago roots. Common brick is plain, sturdy and built to last, which is exactly what good systems should be.</p>
+      <p style="color:var(--muted)">Based in Las Vegas. Working with businesses anywhere.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--blush);text-align:center}
+.contact h2{font-size:clamp(36px,5vw,56px)}
+.contact .lede{margin:20px auto 34px;color:var(--ink)}
+.contact .ctas{justify-content:center}
+.contact .note{color:var(--ink)}
+footer{padding:34px max(6vw,18px);text-align:center;font-size:13px;color:var(--muted)}
+footer img{height:48px;display:block;margin:0 auto 14px}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <p class="caps">Contact</p>
+    <h2 style="margin-top:14px">Let's <em>talk.</em></h2>
+    <p class="lede">Whether it's one messy process or the whole operation, tell me a little about your business and what's been on your mind. We'll take it from there.</p>
+    <div class="ctas"><a class="btn solid" id="book2" href="mailto:commonbrickadvisory@gmail.com?subject=Booking%20a%2015-minute%20call">Book a 15-minute call</a><a class="btn line" href="mailto:commonbrickadvisory@gmail.com">Email me</a></div>
+    <p class="note">commonbrickadvisory@gmail.com</p>
+  </div>
+</section>
+<footer><img src="cba-lockup-brick.png" alt="Common Brick Advisory">Las Vegas, Nevada &middot; Operations, project management and event strategy</footer>
+
+<script>
+{
+  /* When your booking page is ready, paste its link between the quotes below. */
+  const BOOKING_LINK = "";
+  if (BOOKING_LINK) for (const id of ["book","book2"]) document.getElementById(id).href = BOOKING_LINK;
+}
+</script>
+</body>
+</html>
